@@ -17,7 +17,7 @@
 ``` 
   {
 	"deviceId":5,
-	"type":"CarLock_open",
+	"type":"CarLock_open"
 	}
 ```
 
