@@ -1,5 +1,5 @@
 
-## 开关锁命令
+## 开锁命令
 
 **POST请求：** 
 
@@ -10,14 +10,14 @@
 |参数|必须|类型|描述|
 |:-------|:---|:-------|:-------|
 | deviceId | 是 |string| Id Int |
-| type | 是 |string| 命令，"车锁开锁"/"车锁关锁" |
+| type | 是 |string| 命令，"CarLock_open" |
 
  **请求数据示例**
 
 ``` 
   {
 	"deviceId":5,
-	"type":"车锁开锁",
+	"type":"CarLock_open",
 	}
 ```
 
