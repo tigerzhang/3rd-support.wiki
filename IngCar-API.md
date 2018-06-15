@@ -16,7 +16,7 @@
  **请求数据示例**
 
 ``` 
-/api/commands/sendto?deviceId=000020180614&type=CarLock_open
+ingcar.yunba.io:8082/api/commands/sendto?deviceId=000020180614&type=CarLock_open
 ```
 
 **返回**
