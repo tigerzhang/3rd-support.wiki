@@ -2,24 +2,21 @@
 
 ## 开锁命令
 
-**POST请求：** 
+**GET请求：** 
 
-- ` api/commands/send `
+- ` api/commands/sendto `
 
 **参数：** 
 
 |参数|必须|类型|描述|
 |:-------|:---|:-------|:-------|
-| deviceId | 是 |string| Id Int |
+| deviceId | 是 |string| uniqueId String |
 | type | 是 |string| 命令，"CarLock_open" |
 
  **请求数据示例**
 
 ``` 
-  {
-	"deviceId":5,
-	"type":"CarLock_open"
-	}
+/api/commands/sendto?deviceId=000020180614&type=CarLock_open
 ```
 
 **返回**
