@@ -28,7 +28,7 @@ curl 'http://ingcar.yunba.io:8082/api/position?deviceId=1'
 
 成功返回200以及命令内容
 
-## 开锁命令
+## 开锁命令（备用）
 
 **GET请求：** 
 
