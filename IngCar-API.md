@@ -21,7 +21,7 @@ curl 'http://ingcar.yunba.io:8082/api/position?deviceId=1'
 ## 开锁
 
 ```
- curl -H 'Content-type:application/json' -X POST -d '{"deviceId":"19","type":"CarLock_close"}' 'http://localhost:8082/api/commands/send'
+ curl -H 'Content-type:application/json' -X POST -d '{"deviceId":"19","type":"CarLock_close"}' 'http://ingcar.yunba.io:8082/api/commands/send'
 
 {"id":0,"attributes":{},"deviceId":19,"type":"CarLock_close","textChannel":false,"description":null}
 ```
