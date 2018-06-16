@@ -21,11 +21,12 @@ curl 'http://ingcar.yunba.io:8082/api/position?deviceId=1'
 ## 开锁
 
 ```
-curl 'http://ingcar.yunba.io:8082/api/commands/send?deviceId=1&type=CarLock_open'
-HTTP 401 Unauthorized - WebApplicationException (SecurityRequestFilter:121 < ...)%
+ curl -H 'Content-type:application/json' -X POST -d '{"deviceId":"19","type":"CarLock_close"}' 'http://localhost:8082/api/commands/send'
+
+{"id":0,"attributes":{},"deviceId":19,"type":"CarLock_close","textChannel":false,"description":null}
 ```
 
-*** 现在有问题，没有权限
+成功返回200以及命令内容
 
 ## 开锁命令
 
